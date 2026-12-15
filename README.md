@@ -1,6 +1,6 @@
 # 👨🏻‍💻 Kauan Teodoro Lucio
 
-**`Analista de IA`** • **`Desenvolvedor FullStack`** • **`Estudante de Engenharia de Software`**
+**`Analista de IA`** • **`Desenvolvedor`** • **`Estudante de Engenharia de Software`**
 
 Me chamo Kauan Teodoro Lucio e moro em Varginha, Minas Gerais. Sou estudante de Engenharia de Software no Grupo Educacional UNIS e trabalho como **Analista de IA na Negretti**, onde atuo com engenharia de IA, desenvolvimento de software e análise do uso de inteligência artificial.
 
@@ -117,6 +117,40 @@ Gosto de construir soluções que juntam código, automação e dados: de aplica
     <img alt="Google Tag Manager" title="Google Tag Manager" src="https://img.shields.io/badge/Google%20Tag%20Manager-246FDB?style=for-the-badge&logo=googletagmanager&logoColor=white" />
     <img alt="Google Analytics" title="Google Analytics" src="https://img.shields.io/badge/Google%20Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" />
 </p>
+
+### 🚀 Principais Projetos
+
+<p align="left">
+  <a href="https://github.com/Teodoro11Kauan/Financiial-Controll">
+    <img alt="Financiial-Controll" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=Financiial-Controll&theme=tokyonight&description_lines_count=2" />
+  </a>
+  <a href="https://github.com/Teodoro11Kauan/Pleaaner">
+    <img alt="Pleaaner" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=Pleaaner&theme=tokyonight&description_lines_count=2" />
+  </a>
+  <a href="https://github.com/Teodoro11Kauan/FastLog">
+    <img alt="FastLog" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=FastLog&theme=tokyonight&description_lines_count=2" />
+  </a>
+  <a href="https://github.com/Teodoro11Kauan/APIRest-TermoConrado">
+    <img alt="APIRest-TermoConrado" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=APIRest-TermoConrado&theme=tokyonight&description_lines_count=2" />
+  </a>
+  <a href="https://github.com/Teodoro11Kauan/Projeto-Harry-">
+    <img alt="Projeto-Harry-" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=Projeto-Harry-&theme=tokyonight&description_lines_count=2" />
+  </a>
+  <a href="https://github.com/Teodoro11Kauan/tecer-planner">
+    <img alt="tecer-planner" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=tecer-planner&theme=tokyonight&description_lines_count=2" />
+  </a>
+</p>
+
+| Projeto | Sobre |
+| --- | --- |
+| [💰 Financiial-Controll](https://github.com/Teodoro11Kauan/Financiial-Controll) | Aplicativo de controle de finanças |
+| [📅 Pleaaner](https://github.com/Teodoro11Kauan/Pleaaner) | Planner de atividades simples e gratuito para faculdade e escola |
+| [🎓 FastLog](https://github.com/Teodoro11Kauan/FastLog) | Projeto extensionista da UNIS |
+| [🔌 APIRest-TermoConrado](https://github.com/Teodoro11Kauan/APIRest-TermoConrado) | API REST para um jogo estilo Termo |
+| [⚡ Projeto-Harry-](https://github.com/Teodoro11Kauan/Projeto-Harry-) | Projeto em PHP |
+| [🗓️ tecer-planner](https://github.com/Teodoro11Kauan/tecer-planner) | Planner em HTML |
+
+<br/>
 
 ### 📊 Estatísticas
 
