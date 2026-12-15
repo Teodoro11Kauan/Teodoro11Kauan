@@ -121,34 +121,26 @@ Gosto de construir soluções que juntam código, automação e dados: de aplica
 ### 🚀 Principais Projetos
 
 <p align="left">
-  <a href="https://github.com/Teodoro11Kauan/Financiial-Controll">
-    <img alt="Financiial-Controll" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=Financiial-Controll&theme=tokyonight&description_lines_count=2" />
-  </a>
-  <a href="https://github.com/Teodoro11Kauan/Pleaaner">
-    <img alt="Pleaaner" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=Pleaaner&theme=tokyonight&description_lines_count=2" />
-  </a>
-  <a href="https://github.com/Teodoro11Kauan/FastLog">
-    <img alt="FastLog" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=FastLog&theme=tokyonight&description_lines_count=2" />
-  </a>
-  <a href="https://github.com/Teodoro11Kauan/APIRest-TermoConrado">
-    <img alt="APIRest-TermoConrado" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=APIRest-TermoConrado&theme=tokyonight&description_lines_count=2" />
-  </a>
-  <a href="https://github.com/Teodoro11Kauan/Projeto-Harry-">
-    <img alt="Projeto-Harry-" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=Projeto-Harry-&theme=tokyonight&description_lines_count=2" />
-  </a>
   <a href="https://github.com/Teodoro11Kauan/tecer-planner">
     <img alt="tecer-planner" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=tecer-planner&theme=tokyonight&description_lines_count=2" />
+  </a>
+  <a href="https://github.com/Teodoro11Kauan/EasyShop">
+    <img alt="EasyShop" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=EasyShop&theme=tokyonight&description_lines_count=2" />
+  </a>
+  <a href="https://github.com/Teodoro11Kauan/hogwarts-php-poo">
+    <img alt="hogwarts-php-poo" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=hogwarts-php-poo&theme=tokyonight&description_lines_count=2" />
+  </a>
+  <a href="https://github.com/Teodoro11Kauan/dr-silagens-site">
+    <img alt="dr-silagens-site" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=dr-silagens-site&theme=tokyonight&description_lines_count=2" />
   </a>
 </p>
 
 | Projeto | Sobre |
 | --- | --- |
-| [💰 Financiial-Controll](https://github.com/Teodoro11Kauan/Financiial-Controll) | Aplicativo de controle de finanças |
-| [📅 Pleaaner](https://github.com/Teodoro11Kauan/Pleaaner) | Planner de atividades simples e gratuito para faculdade e escola |
-| [🎓 FastLog](https://github.com/Teodoro11Kauan/FastLog) | Projeto extensionista da UNIS |
-| [🔌 APIRest-TermoConrado](https://github.com/Teodoro11Kauan/APIRest-TermoConrado) | API REST para um jogo estilo Termo |
-| [⚡ Projeto-Harry-](https://github.com/Teodoro11Kauan/Projeto-Harry-) | Projeto em PHP |
-| [🗓️ tecer-planner](https://github.com/Teodoro11Kauan/tecer-planner) | Planner em HTML |
+| [🗓️ Tecer Planner](https://github.com/Teodoro11Kauan/tecer-planner) | Planner de tarefas e disciplinas para estudantes, com bot do Telegram ([no ar](https://tecer-planner.web.app)) |
+| [🛒 EasyShop](https://github.com/Teodoro11Kauan/EasyShop) | App Android em .NET MAUI que combina SQLite e LiteDB (projeto em grupo) |
+| [⚡ Hogwarts PHP POO](https://github.com/Teodoro11Kauan/hogwarts-php-poo) | Sistema escolar para praticar orientação a objetos em PHP (projeto em grupo) |
+| [🌽 D&R Silagens](https://github.com/Teodoro11Kauan/dr-silagens-site) | Site institucional criado como projeto extensionista da UNIS |
 
 <br/>
 
