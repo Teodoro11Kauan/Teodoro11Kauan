@@ -130,8 +130,8 @@ Gosto de construir soluções que juntam código, automação e dados: de aplica
   <a href="https://github.com/Teodoro11Kauan/hogwarts-php-poo">
     <img alt="hogwarts-php-poo" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=hogwarts-php-poo&theme=tokyonight&description_lines_count=2" />
   </a>
-  <a href="https://github.com/Teodoro11Kauan/dr-silagens-site">
-    <img alt="dr-silagens-site" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=dr-silagens-site&theme=tokyonight&description_lines_count=2" />
+  <a href="https://github.com/Teodoro11Kauan/cinefolify">
+    <img alt="cinefolify" src="https://github-readme-stats.vercel.app/api/pin/?username=Teodoro11Kauan&repo=cinefolify&theme=tokyonight&description_lines_count=2" />
   </a>
 </p>
 
