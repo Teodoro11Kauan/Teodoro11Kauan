@@ -140,7 +140,7 @@ Gosto de construir soluções que juntam código, automação e dados: de aplica
 | [🗓️ Tecer Planner](https://github.com/Teodoro11Kauan/tecer-planner) | Planner de tarefas e disciplinas para estudantes, com bot do Telegram ([no ar](https://tecer-planner.web.app)) |
 | [🛒 EasyShop](https://github.com/Teodoro11Kauan/EasyShop) | App Android em .NET MAUI que combina SQLite e LiteDB (projeto em grupo) |
 | [⚡ Hogwarts PHP POO](https://github.com/Teodoro11Kauan/hogwarts-php-poo) | Sistema escolar para praticar orientação a objetos em PHP (projeto em grupo) |
-| [🌽 D&R Silagens](https://github.com/Teodoro11Kauan/dr-silagens-site) | Site institucional criado como projeto extensionista da UNIS |
+| [🎞️ Cinefolify](https://github.com/Teodoro11Kauan/cinefolify) | Site institucional criado como projeto extensionista da UNIS |
 
 <br/>
 
